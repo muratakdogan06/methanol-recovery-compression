@@ -1,0 +1,187 @@
+{
+  "species": [
+    "carbon dioxide",
+    "hydrogen",
+    "methanol",
+    "water",
+    "carbon monoxide",
+    "nitrogen"
+  ],
+  "CASs": [
+    "124-38-9",
+    "1333-74-0",
+    "67-56-1",
+    "7732-18-5",
+    "630-08-0",
+    "7727-37-9"
+  ],
+  "MWs_g_mol": [
+    44.0095,
+    2.01588,
+    32.04186,
+    18.01528,
+    28.0101,
+    28.0134
+  ],
+  "Tcs_K": [
+    304.1282,
+    33.145,
+    513.38,
+    647.096,
+    132.86,
+    126.192
+  ],
+  "Pcs_Pa": [
+    7377300.0,
+    1296400.0,
+    8215850.0,
+    22064000.0,
+    3494000.0,
+    3395800.0
+  ],
+  "omegas": [
+    0.22394,
+    -0.219,
+    0.5625,
+    0.3443,
+    0.0497,
+    0.0372
+  ],
+  "Hfgs_J_mol": [
+    -393474.0,
+    0.0,
+    -200700.0,
+    -241822.0,
+    -110525.0,
+    0.0
+  ],
+  "PR_kij": [
+    [
+      0.0,
+      -0.1622,
+      0.0583,
+      0.0952,
+      0,
+      -0.0122
+    ],
+    [
+      -0.1622,
+      0.0,
+      0,
+      0,
+      0.0919,
+      0.0711
+    ],
+    [
+      0.0583,
+      0,
+      0.0,
+      -0.0778,
+      0,
+      -0.2141
+    ],
+    [
+      0.0952,
+      0,
+      -0.0778,
+      0.0,
+      0,
+      0
+    ],
+    [
+      0,
+      0.0919,
+      0,
+      0,
+      0.0,
+      0.03
+    ],
+    [
+      -0.0122,
+      0.0711,
+      -0.2141,
+      0,
+      0.03,
+      0.0
+    ]
+  ],
+  "PR_kij_available": [
+    [
+      true,
+      true,
+      true,
+      true,
+      false,
+      true
+    ],
+    [
+      true,
+      true,
+      false,
+      false,
+      true,
+      true
+    ],
+    [
+      true,
+      false,
+      true,
+      true,
+      false,
+      true
+    ],
+    [
+      true,
+      false,
+      true,
+      true,
+      false,
+      false
+    ],
+    [
+      false,
+      true,
+      false,
+      false,
+      true,
+      true
+    ],
+    [
+      true,
+      true,
+      true,
+      false,
+      true,
+      true
+    ]
+  ],
+  "NRTL_tau_b_K": [
+    [
+      0.0,
+      -95.13209282738782
+    ],
+    [
+      398.95345259688855,
+      0.0
+    ]
+  ],
+  "NRTL_alpha": [
+    [
+      0.0,
+      0.2999
+    ],
+    [
+      0.2999,
+      0.0
+    ]
+  ],
+  "vapor_pressure_methods": [
+    "HEOS_FIT",
+    "IAPWS_PSAT"
+  ],
+  "source": "thermo0.6.0 embedded ChemSep interaction parameters; missing PR pairs default0 are explicitly flagged.",
+  "sources": [
+    "https://thermo.readthedocs.io/thermo.interaction_parameters.html",
+    "https://trc.nist.gov/ThermoML/10.1016/j.jct.2009.11.020.html"
+  ]
+}

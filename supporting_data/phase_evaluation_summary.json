@@ -1,0 +1,32 @@
+[
+  {
+    "role": "CALIBRATE_CO2",
+    "n": 6,
+    "MAPE_percent": 4.075645550079369,
+    "max_absolute_relative_percent": 7.928309176173021
+  },
+  {
+    "role": "CALIBRATE_H2",
+    "n": 4,
+    "MAPE_percent": 0.8053222467589494,
+    "max_absolute_relative_percent": 0.910728962016405
+  },
+  {
+    "role": "VALIDATE_H2_PRESSURE_BLOCK",
+    "n": 3,
+    "MAPE_percent": 0.9585422067240001,
+    "max_absolute_relative_percent": 1.5799842453750657
+  },
+  {
+    "role": "VALIDATE_CO2_SOURCE",
+    "n": 3,
+    "MAPE_percent": 3.489766961596422,
+    "max_absolute_relative_percent": 5.130888340918604
+  },
+  {
+    "role": "STRESS_H2_TERNARY_SOURCE",
+    "n": 5,
+    "MAPE_percent": 35.08429031775968,
+    "max_absolute_relative_percent": 47.885341402015
+  }
+]

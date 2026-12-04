@@ -1,0 +1,29 @@
+{
+  "endpoints": [
+    {
+      "T_K": 293.15,
+      "xN2": 0.0002320185614849188,
+      "P_Pa": 114611.32523873795,
+      "pN2_Pa": 101325.0,
+      "H_fugacity_Pa": 436551661.14916867,
+      "H_partial_Pa": 436710750.0,
+      "role": "anchoring_not_validation"
+    },
+    {
+      "T_K": 313.15,
+      "xN2": 0.00023529411764705883,
+      "P_Pa": 137668.35146194827,
+      "pN2_Pa": 101325.0,
+      "H_fugacity_Pa": 430934906.8817835,
+      "H_partial_Pa": 430631250.0,
+      "role": "anchoring_not_validation"
+    }
+  ],
+  "interpolation": "ln fugacityHenry linear versus1/T only within293.15to313.15K",
+  "water_Henry_unchanged": true,
+  "role": "exploratory_Tokunaga_anchored_source_sensitivity_not_corrected_truth",
+  "fitted_optimizer": false,
+  "H_fugacity298_Pa": 435069778.4397605,
+  "frozen_H_fugacity298_Pa": 348175532.55609214,
+  "H_ratio298": 1.2495702246672644
+}

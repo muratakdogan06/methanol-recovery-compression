@@ -1,0 +1,26 @@
+{
+  "primary_theta": [
+    16.574019800962144,
+    -1.3623131059822233,
+    0.4755605862850781,
+    -2.601342811196737
+  ],
+  "alternate_total_pressure_theta": [
+    16.574019800962144,
+    -1.3623131059822233,
+    0.4755605862850781,
+    -2.6325880332009275
+  ],
+  "delta_ln_H2": -0.03124522200419033,
+  "H2_ratio_at_pure_methanol": 0.9692378654797404,
+  "calibration_ids": [
+    "Wu2019_D3_R001",
+    "Wu2019_D3_R002",
+    "Wu2019_D3_R003",
+    "Wu2019_D3_R004"
+  ],
+  "CO2_parameters_unchanged": true,
+  "kinetic_parameters_changed": false,
+  "product_outputs_used_for_calibration": false,
+  "new_analytical_H2_intercept": 1
+}

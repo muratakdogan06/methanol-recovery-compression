@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "checks": 474,
+  "stationary_rows_verified": 128,
+  "matched_state_model_combinations_resolved_twice": 16,
+  "nominal_product_outputs_recalculated": 96,
+  "max_stationary_balance_relative_residual": 2.1398175878642763e-10,
+  "max_product_mol_per_fresh_difference": 9.71445146547012e-17,
+  "max_purity_fraction_difference": 1.5543122344752192e-15,
+  "max_specific_work_kWh_kg_difference": 1.687538997430238e-14,
+  "limitations": "Saved flash-pressure/source-transfer phase states are supplied; default replay reconstructs their metrics/counts but does not re-solve both full phase blocks. No regression refit. No experimental validation."
+}

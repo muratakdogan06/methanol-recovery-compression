@@ -1,0 +1,61 @@
+﻿file,manuscript_or_SI,purpose,sha256
+reproducibility/replay.py,Methods 2.12; SI S8,Numerical replay entry point,1fd346eafd1acf50c0fa98a56b603791391de9416d42d6cbf5a5eb72a24a21de
+reproducibility/reactor_pilot_2026_11_05/reactor.py,Methods 2.6; SI S4,Fixed kinetic expressions,2623faba14b1bfa58aa7bb4370680e1b3aaaf2c847949a58114c6c9060304fd5
+reproducibility/conditional_pilot_execution_2026_11_05/independent_reference.py,Methods 2.10; SI S4,Independent kinetic transcription,1f6b29f173047652420add8581962e4b589d83323dd40d2559b1ab88e235e294
+reproducibility/wp3_final_2026_11_09/cstr_reference.py,Methods 2.5–2.6; SI S4,Two CSTR solution formulations,ce9898b044dae174ac7e014459a2b0d9861c461389bf291593c7b99537c766a7
+reproducibility/four_step_engineering_2026_11_09/process_model.py,Methods 2.5; SI S3,"Property setup, binary column, and compression routines used by replay",71e300815133cdcfb4a968a413bfa01c1f460cbc9abd9632242e8e88d187448d
+reproducibility/separation_calibration_2026_11_10/phase_variant.py,Methods 2.6; SI S5,PR/NRTL/Henry equilibrium equations,8ede920c91406705b846b4b00291d6144c38eebc4b2095b5ed41884f077504f5
+reproducibility/n2_solubility_check_2026_11_11/n2_local.py,"Methods 2.5, 2.11; SI S3, S5",Ideal contact and contact-property alternative,51130e857ccdecedda14642cf63cb12a6275d3cd204325cdd5a4721cf8c3035c
+reproducibility/separation_applicability_2026_11_10/independent_PR.py,"Methods 2.10; SI S5, S8",Independent PR equations used for archived verification,8401d8f7025b0cc0b38694bdacd4a2af647d685ae9702742462052e97a30f2f7
+reproducibility/requirements.txt,Methods 2.12; SI S8,Declared direct dependency versions,ab9e81e81f6302ca060c3474a70049d278fba69e524951f1524bad9e90c59b89
+reproducibility/four_step_engineering_2026_11_09/08_property_parameters.json,"SI S3, S5; Tables S3–S4",Fixed phase-property inputs,e13d81f40062502de2808269ab3904613859211fa89a06d8cfb4882d8075ad91
+reproducibility/separation_calibration_2026_11_10/03_fitted_parameters_locked.json,"SI S3, S5; Tables S3–S4",Primary calibrated phase parameters,02c901ec5a050c0e6648b42b7995001c96571e2292933307dfcb84ee9e510798
+reproducibility/separation_calibration_2026_11_10/11_shared_property_inputs.json,"SI S3, S5; Tables S3–S4",Calibration and derivative-check property snapshot,80c081b1ca356ae9f371120259f88bbacb9024b6e55992dcfbd8a806593f84c1
+reproducibility/separation_calibration_2026_11_10/01_roles_inputs21.csv,"SI S3, S5; Tables S3–S4",Calibration/evaluation row roles,d28810d5d89b19ad3c5999e5e6bdb09a5e5c3e6c1b2f548d899489ee346f5988
+reproducibility/n2_solubility_check_2026_11_11/06_shared_property_inputs.json,"SI S3, S5; Tables S3–S4",Nominal contact-property snapshot,291fdacc020cd6cec15803c609df723593d759a71beba5d7b03feedda7591cea
+reproducibility/n2_solubility_check_2026_11_11/10_Tokunaga_sensitivity_anchor.json,"SI S3, S5; Tables S3–S4",Contact-only nitrogen-solubility alternative,2ca3b0ff9b6d8561b55604a3cd697411eb16aa7a4e6b91f2f50271bfb31cb55d
+reproducibility/data/stationary_inputs64.csv,Results 3.3; SI S4; Table S5,32 reactor observations represented under two flow conventions,756cfc620b1d172073abfbe8c50c03a44b6897141dee31273877735b18a91d6a
+reproducibility/data/stationary_predictions128.csv,Results 3.3; SI S4; Table S5,Two fixed-model predictions under both flow conventions,57ef05bfea47921a77f56c1d0ce7ce2eeb53574219801bf58120c5df8f6c1b7f
+reproducibility/data/fuel_matched_pairs_2026_11_12__04_states96.json,Results 3.5; SI S8,Saved nominal phase states used as replay initialization,d06f8aa65ea5ded266ec4d9116e0062cd7309e0a4583b82f8ada02780e92181d
+reproducibility/data/data__02_source_product_cases96.csv,Results 3.5; Table 4; SI S8,Nominal product targets used by numerical replay,62be6a5a5f3f8aefd6fb45f38bfe11d56a1bb1551abbf9ca81a96da22213532e
+reproducibility/data/data__01_formation_recovery_decomposition32.csv,Results 3.6; SI S7; Table S8,Exact factorization targets used by numerical replay,8b42bf779d73fb6299dddc728e09956b352525a0529f3ae952dae01e1c015c3f
+reproducibility/data/06_pressure_cases72.csv,Results 3.5; SI S6; Table S7,Flash-pressure screen counts checked by replay,61be851d5b91ad4ac9693e24ce0be72eb47c2a3a1a35180bd42184e313b0a9bf
+reproducibility/data/17_Javed_product_cases72.csv,Results 3.7; SI S2; Table S11,Source-transfer screen counts checked by replay,9dab13be576acdfaf1e6406fa430b7092de94818e6862ca434432df60585d0f3
+supporting_data/source_qualification9.csv,Methods 2.1–2.2; SI S1,Source qualification records explicitly archived in SI,bc75fbdac4729855c6efa957d6db62c87bd251485d2ee035547ebac34f244254
+supporting_data/phase_model_calibrated21.csv,SI S5; Table S4,Observed and predicted solubility values,c0effa7a8445eafa246ecd8a0d8722319c69a231bb8d69b09bc437e3f1365f21
+supporting_data/phase_evaluation_summary.json,SI S5.3; Table S4,Solubility deviation summaries,3aabf93687edc14f027c82e47849fd3c8096374eb399bc10887c2fbcd4f09e45
+supporting_data/formation_recovery32.csv,Results 3.6; SI S7; Table S8,Formation/recovery factors and unrounded paired metrics,8b42bf779d73fb6299dddc728e09956b352525a0529f3ae952dae01e1c015c3f
+supporting_data/paired_metrics32.csv,Results 3.6; SI S7,Paired discrepancies and recovery metrics,5317c461c2358b17530ca361238ac2338d330cdb48fa46ebfbbc13c17a7f628f
+supporting_data/nominal_products96.csv,Results 3.5; Table 4; SI S8,"Complete nominal purity, recovery, and compression outputs",62be6a5a5f3f8aefd6fb45f38bfe11d56a1bb1551abbf9ca81a96da22213532e
+supporting_data/stage_contrasts32.csv,Results 3.5; SI S6; Table S6; Figure S2,Signed stage contributions,bbc943f2bddeba539af77bcf6c6c091ec938b9cc83e84792162d44ae9b4baa6a
+supporting_data/flash_pressure_products72.csv,Results 3.5; SI S6; Table S7,All flash-pressure outputs including failed screens,61be851d5b91ad4ac9693e24ce0be72eb47c2a3a1a35180bd42184e313b0a9bf
+supporting_data/flash_pressure_contrasts24.csv,Results 3.5–3.6; SI S6; Table S7; Figure S3,Flash-pressure contrasts and 240 °C crossings,8657fcfeec3b38ba209f148f366af392340b215715d6130260079a0698e97533
+supporting_data/source_transfer_predictions48.csv,Results 3.7; SI S2; Table S10,Source-transfer fixed-kinetic predictions,0c6c475949b5d6b6c0156a20a9e4e1d7784c6913a6110748d6b82d6060136f63
+supporting_data/source_transfer_metrics4.csv,Results 3.7; Table S10,Source-transfer outlet errors,5363ab13dea812c8f2a3aa3a7a46e4d9bdfad72d716f9b1c6668024e7dfbbd40
+supporting_data/source_transfer_products72.csv,Results 3.7; SI S2; Table S11,Complete source-transfer purity screens,9dab13be576acdfaf1e6406fa430b7092de94818e6862ca434432df60585d0f3
+supporting_data/stationary_residuals128.csv,Results 3.2–3.3; Table S5; Figure S1,"Signed errors, carbon closure, and reaction-network residuals",ae291932685e2c92bba78e30be8e3b9a10442df4f3035c926781fb79c843466c
+supporting_data/paired_scenarios48.csv,Results 3.6; Table S9; Figure 2,"Paired work, ratios, and supply-pressure switches",f0b970b15724b941490595b45854c65eadbdabf76a37cdd79ef2eab89d992c00
+supporting_data/supply_pressure_curves1212.csv,Results 3.6; Figure S4,101-point supply-pressure curves for each temperature and outlet branch,2602dd20ad9af55009d2ff75c8da8c2336ed617e8e66f3be7ebc426f0567231b
+supporting_data/carbon_normalization32.csv,Results 3.2; SI S4,Specified carbon-residual allocation diagnostic,a88d29dc453491dcd51a98ceb3bac0d29476d6edacbfbe02511fe94b35896686
+supporting_data/work_factor32.csv,Results 3.6; SI S7,Common-work and contact-carrier factor checks,bb28588a1be312bec22204c1f49e7421c193ef7dbffa4fff03283715adcd8272
+supporting_data/source_transfer_inputs12.csv,Methods 2.3–2.4; SI S2,Observation-specific source-transfer inputs,801129a0275c196cad36934fabc724a8ad463633724d1824eb555dc18c245e69
+supporting_data/source_transfer_pairs6.csv,SI S2; Table S1,Nominal pair definitions and input differences,9a21e7aebb9ed183d15e77aa8c720b63564820366e749558591808ee40f745e7
+supporting_data/flash_pressure_states72.json,"SI S6, S8",Archived flash-pressure phase states,b090878aa4c9b1d7cd62c44661028278292b2dfbc529dd17983a4691423685bd
+supporting_data/source_transfer_states72.json,"SI S2, S8",Archived source-transfer phase states,238d08f6170b57c665073beb93fbe99d71beee621ba0e5574f688a1e8a06b8a5
+supporting_data/H2_pressure_calibration4.csv,SI S5.2,Four observations used for alternative H2 intercept,c4df269dbdf6fb4b88eef9dd0fc285221e4b66397ea4eef2e81376c6c87b2b94
+supporting_data/H2_alternative_parameters.json,SI S5.2,Alternative H2 calibration parameters,654382c7f3bd099ea229021cf68ed9ac00d998aa7befcb4e5889c3298b5bc5fb
+supporting_data/H2_pressure_cases30.csv,"SI S5.2, S8",24 alternative-calibration outputs and six nominal replays,470ecc02791dd8b3ebfc8ec1f58b89aa98ab951fa9d491e74544c1b0359cff18
+supporting_data/H2_pressure_states30.json,"SI S5.2, S8",Phase states for alternative calibration and nominal replays,a4d0cc710ef9e20b292254f8deb38a6fe1ef9840d40c5ce245a088bf6e199eff
+supporting_data/H2_pressure_metrics8.csv,SI S5.2,Changes in paired metrics under alternative H2 calibration,d5cc582cf8c7ed911c0bbe3c9c094345618c9e80315d78334f23d06e14b0dc32
+verification/nominal_independent_checks.json,Methods 2.10; SI S8,Archived nominal independent numerical checks,0d343d2e241b403153cc9c67261f2d4c84bc585ca46bd0e19ecc7a18c454491b
+verification/flash_pressure_independent_checks.json,"Methods 2.10; SI S6, S8",Archived flash-pressure independent checks,91fc1b4eb9270fa75ce4d3ec327aea15b3e74a841b8d4b1ebf93ccd104b48c44
+verification/source_transfer_independent_checks.json,"Methods 2.10; SI S2, S8",Archived source-transfer independent checks,380ef39281397f36ac3dec45ea5b2249abbb3289902b87811aeca856b9af1db1
+verification/H2_pressure_independent_checks.json,"Methods 2.10; SI S5.2, S8",Archived H2-calibration sensitivity checks,cfe9e87befdca74a6e7485cd5f00e2aa1c0d49d421210d5ea4db5fa2699cd556
+verification/archived_replay_report.json,Methods 2.12; SI S8,Previously executed numerical replay report; not a new run,376a9de0995f3e428aa821c2a3e554c3f2b82251a5cc47ce9f8f48c4aa34d54f
+supporting_data/Fig_1_data.csv,Fig_1,Numerical values underlying the manuscript/SI figure; no image file included,fc0c7174f2cb2e632e9346c0ce74b60fc60c72e47f10df3df56fdb8a188eb9e1
+supporting_data/Fig_2_data.csv,Fig_2,Numerical values underlying the manuscript/SI figure; no image file included,73a89d2eadc2aa5070cd23a49ecbb63eafd3a313380c19c0e1763e67a563f070
+supporting_data/Fig_3_data.csv,Fig_3,Numerical values underlying the manuscript/SI figure; no image file included,a9e633d6ab278fbd6511bb989af3208070bdd686db6ab90bdb272d96d2c46f2f
+supporting_data/Fig_S2_data.csv,Fig_S2,Numerical values underlying the manuscript/SI figure; no image file included,c578d49baf236070f3506dbc798dd048b82e927e5e25726301085f52e6a0df89
+README.md,Methods 2.12; SI S8,Repository navigation and replay scope,e46be11f42fedfd5a11db9929e0e45c28bbf3490ed8b12902706a9b6f8c003d7
+reproducibility/README.txt,Methods 2.12; SI S8,Numerical entry-point instructions,0adb2fd0f8e3cc7c589fc0bfbf9865a1a71c4c39d27b6f730a341cb4f7d05ceb
+reproducibility/INPUT_SHA256.json,SI S8,Integrity manifest for exactly the selected runtime files,0dc0acd3acd4580a0f0526bd911e2651b77a0e1fcf3b0d52dd42e3f95b5db3a7

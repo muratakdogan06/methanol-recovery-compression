@@ -1,0 +1,7 @@
+pair_id,Run_ID_low,Run_ID_high,nominal_T_C,mass_g,actual_delta_T_K,feed_flow_relative_difference,max_feed_fraction_absolute_difference,exact_input_match,role
+J0p2_T230,16,21,230,0.2,-0.05000000000001137,0.0017331022530329143,0.0030000000000000027,False,"Nominal-design, near-matched pair;actual source inputs retained, not a controlled pressure intervention."
+J0p2_T240,17,20,240,0.2,-0.6200000000000045,0.0010848340203948315,0.0010700000000000154,False,"Nominal-design, near-matched pair;actual source inputs retained, not a controlled pressure intervention."
+J0p2_T250,18,19,250,0.2,-0.07000000000005002,0.001299545159194393,0.0050000000000000044,False,"Nominal-design, near-matched pair;actual source inputs retained, not a controlled pressure intervention."
+J0p1_T230,35,40,230,0.1,0.029999999999972715,-0.0005769508149429114,0.0030000000000000027,False,"Nominal-design, near-matched pair;actual source inputs retained, not a controlled pressure intervention."
+J0p1_T240,36,39,240,0.1,0.13999999999998636,0.001588447653429581,0.0006699999999999484,False,"Nominal-design, near-matched pair;actual source inputs retained, not a controlled pressure intervention."
+J0p1_T250,37,38,250,0.1,0.67999999999995,0.00028835063437138153,0.0030000000000000027,False,"Nominal-design, near-matched pair;actual source inputs retained, not a controlled pressure intervention."
