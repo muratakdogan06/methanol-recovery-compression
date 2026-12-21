@@ -1,0 +1,245 @@
+{
+  "qa4": {
+    "max_dual_solver_diff_mol_s": 9.31058615621927e-18,
+    "max_atom_relative_error": 2.504629363967804e-16,
+    "alphas": {
+      "Seidel": {
+        "VBF1996": 1.2058846293517513,
+        "Nestler2020_SRK": 0.37082476397459274,
+        "Slotboom2020_6p": 1.166589789694423,
+        "vanSchagen2025_7p": 0.6090743083524023
+      },
+      "TUBerlin": {
+        "VBF1996": 5.736433436161268,
+        "Nestler2020_SRK": 3.442184079869101,
+        "Slotboom2020_6p": 7.085754919383118,
+        "vanSchagen2025_7p": 5.9931936431487
+      }
+    },
+    "n_reactor_rows": 352,
+    "n_pair_rows": 176
+  },
+  "seidel_32_summary": [
+    {
+      "dataset": "Seidel",
+      "n": 32,
+      "mode": "fixed",
+      "model": "VBF1996",
+      "alpha_cat": 1.0,
+      "MeOH_MAE_pp": 0.16970285073209457,
+      "MeOH_bias_pp": -0.036109686795337,
+      "MeOH_pos": 15,
+      "MeOH_neg": 17,
+      "CO_MAE_pp": 0.23339251149359488,
+      "CO_bias_pp": 0.23339251149359488
+    },
+    {
+      "dataset": "Seidel",
+      "n": 32,
+      "mode": "fixed",
+      "model": "Nestler2020_SRK",
+      "alpha_cat": 1.0,
+      "MeOH_MAE_pp": 0.4940152385753532,
+      "MeOH_bias_pp": 0.4940152385753532,
+      "MeOH_pos": 32,
+      "MeOH_neg": 0,
+      "CO_MAE_pp": 0.06502654158192313,
+      "CO_bias_pp": 0.03833580709277302
+    },
+    {
+      "dataset": "Seidel",
+      "n": 32,
+      "mode": "fixed",
+      "model": "Slotboom2020_6p",
+      "alpha_cat": 1.0,
+      "MeOH_MAE_pp": 0.09667441254385273,
+      "MeOH_bias_pp": -0.036308025285037945,
+      "MeOH_pos": 14,
+      "MeOH_neg": 18,
+      "CO_MAE_pp": 0.08503995458441554,
+      "CO_bias_pp": 0.060677800094230405
+    },
+    {
+      "dataset": "Seidel",
+      "n": 32,
+      "mode": "fixed",
+      "model": "vanSchagen2025_7p",
+      "alpha_cat": 1.0,
+      "MeOH_MAE_pp": 0.26779094032995776,
+      "MeOH_bias_pp": 0.26779094032995776,
+      "MeOH_pos": 32,
+      "MeOH_neg": 0,
+      "CO_MAE_pp": 0.11663138158272138,
+      "CO_bias_pp": -0.10091824521281101
+    },
+    {
+      "dataset": "Seidel",
+      "n": 32,
+      "mode": "alpha_scaled",
+      "model": "VBF1996",
+      "alpha_cat": 1.2058846293517513,
+      "MeOH_MAE_pp": 0.15697902858757706,
+      "MeOH_bias_pp": 0.03654792691869074,
+      "MeOH_pos": 20,
+      "MeOH_neg": 12,
+      "CO_MAE_pp": 0.21309692565015104,
+      "CO_bias_pp": 0.21309692565015104
+    },
+    {
+      "dataset": "Seidel",
+      "n": 32,
+      "mode": "alpha_scaled",
+      "model": "Nestler2020_SRK",
+      "alpha_cat": 0.37082476397459274,
+      "MeOH_MAE_pp": 0.08467696034214302,
+      "MeOH_bias_pp": 0.03500715590411993,
+      "MeOH_pos": 24,
+      "MeOH_neg": 8,
+      "CO_MAE_pp": 0.10402582935472302,
+      "CO_bias_pp": 0.10402582935472302
+    },
+    {
+      "dataset": "Seidel",
+      "n": 32,
+      "mode": "alpha_scaled",
+      "model": "Slotboom2020_6p",
+      "alpha_cat": 1.166589789694423,
+      "MeOH_MAE_pp": 0.0837520881530899,
+      "MeOH_bias_pp": 0.0256465940222282,
+      "MeOH_pos": 20,
+      "MeOH_neg": 12,
+      "CO_MAE_pp": 0.07981907920156989,
+      "CO_bias_pp": 0.06436917418008757
+    },
+    {
+      "dataset": "Seidel",
+      "n": 32,
+      "mode": "alpha_scaled",
+      "model": "vanSchagen2025_7p",
+      "alpha_cat": 0.6090743083524023,
+      "MeOH_MAE_pp": 0.08238527490205917,
+      "MeOH_bias_pp": 0.02839968222331636,
+      "MeOH_pos": 21,
+      "MeOH_neg": 11,
+      "CO_MAE_pp": 0.16334048776655138,
+      "CO_bias_pp": -0.1520455750593902
+    }
+  ],
+  "tu_berlin_12_summary": [
+    {
+      "dataset": "TUBerlin",
+      "n": 12,
+      "mode": "fixed",
+      "model": "VBF1996",
+      "alpha_cat": 1.0,
+      "MeOH_MAE_pp": 0.5328343257574047,
+      "MeOH_bias_pp": -0.5328343257574047,
+      "MeOH_pos": 0,
+      "MeOH_neg": 12,
+      "CO_MAE_pp": 0.6568656366979274,
+      "CO_bias_pp": 0.6568656366979274
+    },
+    {
+      "dataset": "TUBerlin",
+      "n": 12,
+      "mode": "fixed",
+      "model": "Nestler2020_SRK",
+      "alpha_cat": 1.0,
+      "MeOH_MAE_pp": 0.465413167629273,
+      "MeOH_bias_pp": -0.465413167629273,
+      "MeOH_pos": 0,
+      "MeOH_neg": 12,
+      "CO_MAE_pp": 0.10457477716900261,
+      "CO_bias_pp": 0.061301609136449664
+    },
+    {
+      "dataset": "TUBerlin",
+      "n": 12,
+      "mode": "fixed",
+      "model": "Slotboom2020_6p",
+      "alpha_cat": 1.0,
+      "MeOH_MAE_pp": 0.47692080703878653,
+      "MeOH_bias_pp": -0.47692080703878653,
+      "MeOH_pos": 0,
+      "MeOH_neg": 12,
+      "CO_MAE_pp": 0.28733202212778464,
+      "CO_bias_pp": -0.28733202212778464
+    },
+    {
+      "dataset": "TUBerlin",
+      "n": 12,
+      "mode": "fixed",
+      "model": "vanSchagen2025_7p",
+      "alpha_cat": 1.0,
+      "MeOH_MAE_pp": 0.6356717686749287,
+      "MeOH_bias_pp": -0.6356717686749287,
+      "MeOH_pos": 0,
+      "MeOH_neg": 12,
+      "CO_MAE_pp": 0.988718552341317,
+      "CO_bias_pp": -0.988718552341317
+    },
+    {
+      "dataset": "TUBerlin",
+      "n": 12,
+      "mode": "alpha_scaled",
+      "model": "VBF1996",
+      "alpha_cat": 5.736433436161268,
+      "MeOH_MAE_pp": 0.06951383429124978,
+      "MeOH_bias_pp": -0.007575342846302066,
+      "MeOH_pos": 3,
+      "MeOH_neg": 9,
+      "CO_MAE_pp": 0.8337144629571722,
+      "CO_bias_pp": 0.8337144629571722
+    },
+    {
+      "dataset": "TUBerlin",
+      "n": 12,
+      "mode": "alpha_scaled",
+      "model": "Nestler2020_SRK",
+      "alpha_cat": 3.442184079869101,
+      "MeOH_MAE_pp": 0.10865049818808324,
+      "MeOH_bias_pp": 0.0015948122423735344,
+      "MeOH_pos": 5,
+      "MeOH_neg": 7,
+      "CO_MAE_pp": 0.46204723377150403,
+      "CO_bias_pp": 0.46204723377150403
+    },
+    {
+      "dataset": "TUBerlin",
+      "n": 12,
+      "mode": "alpha_scaled",
+      "model": "Slotboom2020_6p",
+      "alpha_cat": 7.085754919383118,
+      "MeOH_MAE_pp": 0.09388546474100255,
+      "MeOH_bias_pp": -0.0024775057766501887,
+      "MeOH_pos": 4,
+      "MeOH_neg": 8,
+      "CO_MAE_pp": 0.4605061601892198,
+      "CO_bias_pp": 0.4605061601892198
+    },
+    {
+      "dataset": "TUBerlin",
+      "n": 12,
+      "mode": "alpha_scaled",
+      "model": "vanSchagen2025_7p",
+      "alpha_cat": 5.9931936431487,
+      "MeOH_MAE_pp": 0.09664359085009912,
+      "MeOH_bias_pp": -0.00040097687929900827,
+      "MeOH_pos": 5,
+      "MeOH_neg": 7,
+      "CO_MAE_pp": 0.25354269833586546,
+      "CO_bias_pp": -0.235804889173823
+    }
+  ],
+  "figures_generated": [
+    "Fig1_outlet_error_vs_pressure.png",
+    "Fig2_work_and_HP_flash_recovery.png",
+    "Fig3_four_panel_model_comparison.png",
+    "Fig4_recovery_amplification_mechanism.png",
+    "Fig5_industrial_recycle_scaleup.png",
+    "FigS1_stagewise_decomposition.png",
+    "FigS2_tu_berlin_validation.png",
+    "FigS3_seidel_H2rich_family2.png",
+    "Graphical_Abstract_JIEC.png"
+  ]
+}

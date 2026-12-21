@@ -1,0 +1,20 @@
+{
+  "max_dual_solver_diff_mol_s": 9.31058615621927e-18,
+  "max_atom_relative_error": 2.504629363967804e-16,
+  "alphas": {
+    "Seidel": {
+      "VBF1996": 1.2058846293517513,
+      "Nestler2020_SRK": 0.37082476397459274,
+      "Slotboom2020_6p": 1.166589789694423,
+      "vanSchagen2025_7p": 0.6090743083524023
+    },
+    "TUBerlin": {
+      "VBF1996": 5.736433436161268,
+      "Nestler2020_SRK": 3.442184079869101,
+      "Slotboom2020_6p": 7.085754919383118,
+      "vanSchagen2025_7p": 5.9931936431487
+    }
+  },
+  "n_reactor_rows": 352,
+  "n_pair_rows": 176
+}
